@@ -142,7 +142,7 @@ Finally, the interface displays the project title "Emotional Memory Garden", and
 
 
 Video demonstration:
-[![Emotional Memory Garden Demo](https://img.youtube.com/vi/-Sm95c32GDE/hqdefault.jpg)](https://youtu.be/K_bKW3YjF7E?is=lxYiNf5jHja3ksHa)
+[![Emotional Memory Garden Demo](https://img.youtube.com/vi/-Sm95c32GDE/hqdefault.jpg)](https://youtu.be/lrlAZSAPdUc?is=xlsuJIOexEn1LCX-)
 
 
 ## 5. Reflection
